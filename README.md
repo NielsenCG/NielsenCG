@@ -1,5 +1,5 @@
 # 💫 About Me:
-I´m an student of Computer Engineering, right now I´m in the third course, I have creativity, leadership and love to work in teams.<br>I´m actually working in three proyects, two videogames and a web page.<br>I always want to learn and improve and grow in different branches in the world of the computers.<br>I want to start researching about the evolution, with the use of neuronal networks.<br>I want to specialize in software application design, backend development, Big Data, and, most importantly, Artificial Intelligence.
+I´m an student of Computer Engineering, right now I´m in the fourth course of the carree, I am creative, I have leadership and love to work in teams.<br>I´m actually working in three proyects, two videogames and a web page.<br>I always want to learn and improve and grow in different branches in the world of the computers.<br>I want to start researching about the evolution, with the use of neuronal networks.<br>I want to specialize in software application design, backend development, Big Data, and, most importantly, Artificial Intelligence.
 
 
 ## 🌐 Socials:
